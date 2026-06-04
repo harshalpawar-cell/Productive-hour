@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Time Worth — Productivity Tracker",
+  "version": "1.1.0",
+  "description": "Automatically tracks how much time you spend on useful vs unuseful websites and gives you a daily productivity score.",
+  "permissions": ["tabs", "storage", "idle", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Time Worth"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
